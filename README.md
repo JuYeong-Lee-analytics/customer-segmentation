@@ -4,7 +4,7 @@ Comparing traditional RFM quintile scoring against K-Means clustering on a riche
 
 ## Why this project
 
-In e-commerce, treating every customer the same wastes marketing budget. This project merges five source tables (customer profile, discounts, marketing spend, online transactions, tax) into one behavioral view of **1,468 customers and ~53,000 transactions** across 2019, then segments customers by actual behavior rather than a single summed score. The goal: test whether clustering on a richer feature set produces more useful segments than traditional RFM quintile scoring, and quantify the difference in dollar terms.
+In e-commerce, treating every customer the same wastes marketing budget. This project merges five source tables (customer profile, discounts, marketing spend, online transactions, tax) into one behavioral view of **1,468 customers and ~53,000 line-item purchase records** (25,061 unique transactions) across 2019, then segments customers by actual behavior rather than a single summed score. The goal: test whether clustering on a richer feature set produces more useful segments than traditional RFM quintile scoring, and quantify the difference in dollar terms.
 
 ## Data
 
@@ -80,7 +80,7 @@ K-Means (8-feature behavioral set, K=3) is the better choice for production use,
 ## Repo structure
 
 ```
-customer_segmentation/
+customer-segmentation/
 ├── README.md
 ├── notebook/
 │   └── Customer_Clustering_Project.ipynb   # full analysis, as run
