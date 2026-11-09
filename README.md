@@ -59,6 +59,7 @@ Model fit: Silhouette 0.336, Davies-Bouldin 1.231 (K-Means). PCA 2D projection e
 - **At-Risk** customers are 11% of the base but only 0.4% of revenue. Heavy investment in win-back campaigns here is unlikely to pay off; this group is more useful as a baseline for what low-engagement acquisition looks like.
 - **One-Time Buyers** spent a meaningful amount in a single visit (avg $1,849) but never returned. The priority isn't "win-back"; it's understanding why the first purchase didn't convert into a second one.
 
+
 ## Notes on segment naming
 
 The original notebook labeled this segment "Dormant Spenders," which implies a customer who used to return and stopped. The actual profile shows 98.8% of this segment are single-purchase customers (`is_single_day_buyer` = 0.99). They never had a repeat-purchase pattern to begin with. This repo relabels it **"One-Time Buyers"**, because the marketing response is completely different: win-back messaging (implying "come back") versus first-purchase conversion messaging (implying "come back for the first time"). The notebook itself keeps the original label as originally run; the corrected label is used in this README and in the regenerated charts under `images/`.
